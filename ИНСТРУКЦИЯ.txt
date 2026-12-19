@@ -1,0 +1,14 @@
+ИНСТРУКЦИЯ
+
+1. На GitHub открой свой репозиторий.
+2. Нажми Add file -> Upload files.
+3. Перетащи color_transition_watcher.py и requirements.txt и нажми Commit changes.
+4. Нажми Add file -> Create new file.
+5. Имя файла: .github/workflows/build-windows.yml
+6. Открой файл build-windows.yml из этой папки в Блокноте, скопируй весь текст и вставь на GitHub.
+7. Нажми Commit changes.
+8. Открой Actions -> Build Windows EXE -> Run workflow.
+9. Когда сборка завершится, открой её и скачай Artifact Color-Transition-Watcher-Windows11.
+10. Распакуй Artifact. Внутри будет Color_Transition_Watcher.exe.
+
+Python на твоём компьютере не нужен. Сборка выполняется на облачной Windows-машине GitHub.
